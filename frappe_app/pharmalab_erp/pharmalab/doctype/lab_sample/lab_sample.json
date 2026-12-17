@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "Lab Sample",
+  "module": "PharmaLab",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "barcode",
+      "fieldtype": "Data",
+      "label": "Sample Barcode",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient_name",
+      "fieldtype": "Data",
+      "label": "Patient",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "test_panel",
+      "fieldtype": "Select",
+      "label": "Test Panel",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "CBC + ESR\nLipid Profile\nHbA1c\nThyroid T3/T4/TSH\nLiver Function"
+    },
+    {
+      "fieldname": "collection_date",
+      "fieldtype": "Date",
+      "label": "Date",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "In Progress\nCompleted\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

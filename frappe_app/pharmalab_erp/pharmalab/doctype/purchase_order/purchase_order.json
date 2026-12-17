@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Purchase Order",
+  "module": "PharmaLab",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "po_no",
+      "fieldtype": "Data",
+      "label": "PO #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "stockist",
+      "fieldtype": "Data",
+      "label": "Pharma Stockist",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "items_count",
+      "fieldtype": "Float",
+      "label": "SKU Lines",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "po_value",
+      "fieldtype": "Float",
+      "label": "Value (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Approved\nPending\nCompleted"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

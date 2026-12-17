@@ -1,0 +1,60 @@
+{
+  "doctype": "DocType",
+  "name": "Medicine Batch",
+  "module": "PharmaLab",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "batch_no",
+      "fieldtype": "Data",
+      "label": "Batch #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "medicine_name",
+      "fieldtype": "Data",
+      "label": "Medicine / Salt",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "stock_qty",
+      "fieldtype": "Float",
+      "label": "Stock Units",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "mrp",
+      "fieldtype": "Float",
+      "label": "MRP (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Active\nExpiring Soon\nCritical"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}
